@@ -1,0 +1,10 @@
+[ ] Extract ZIP
+[ ] Open extracted StudentManagementSystem_New folder in NetBeans (File > Open Project)
+[ ] Wait for Maven dependencies
+[ ] Start XAMPP MySQL
+[ ] Check DB.java username/password
+[ ] Clean and Build
+[ ] Run Main
+[ ] Add Student and test Search / View / Update / Delete
+[ ] Add Attendance for an existing Student ID, then click View Attendance
+[ ] Add Marks for an existing Student ID, then click View Marks
